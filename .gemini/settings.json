@@ -1,0 +1,22 @@
+{
+    "tools": {
+      "allowed": [
+        "list_directory",
+        "read_file",
+        "search_file_content",
+        "glob",
+        "web_fetch",
+        "google_web_search",
+        "run_shell_command(ls)",
+        "run_shell_command(git)"
+      ]
+    },
+  "mcpServers": {
+    "xcode-tools": {
+      "command": "xcrun",
+      "args": [
+        "mcpbridge"
+      ]
+    }
+  }
+}

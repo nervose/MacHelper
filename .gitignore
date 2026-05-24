@@ -1,0 +1,43 @@
+# Xcode
+#
+# gitignore contributors: remember to update Xcode.patch, too
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.playground.xcworkspace
+xcuserdata/
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid tracking.build directory
+.build/
+.swiftpm/
+
+# macOS
+#
+#
+.DS_Store
+*.swp
+*-shm
+*-wal
+
+# User settings
+*.xcuserstate
+project.xcworkspace/xcuserdata/
+
+# Compiled products
+*.app
+*.appex
+*.framework
+*.dSYM
+*.zip
+*.xcarchive
+
+# Logs
+Logs/
+Index/
+
+# IDE
+.idea/
+.vscode/
